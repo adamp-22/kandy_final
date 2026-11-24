@@ -2,8 +2,6 @@
 
 Can small image changes fool an AI-image detector? We compare a CNN trained from scratch with a ResNet18 trained further on CIFAKE.
 
-Adam and Gabor both worked on the human and AI-assisted parts of the project because the other two group members dropped out.
-
 ## Notebooks
 
 Open these in order:
