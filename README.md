@@ -1,21 +1,31 @@
-# Kandy — Phase 1 report
+# Kandy
 
-Can small image changes fool an AI-image detector? We compare a CNN trained from scratch with a ResNet18 trained further on CIFAKE.
+Can small image changes fool an AI-image detector, and what did the detector learn? We compare a CNN trained from scratch with a ResNet18 trained further on CIFAKE.
 
 ## Notebooks
 
-Open these in order:
+**Phase 1: how do the models behave?** Open these in order:
 
 1. [Data exploration](phase1/01_data_exploration.ipynb)
 2. [CNN training and visualizations](phase1/02_cnn_training_and_visualization.ipynb)
 3. [ResNet18 training and visualizations](phase1/03_resnet18_finetuning_and_visualization.ipynb)
 
-The saved outputs are visible on GitHub. The notebooks include training code, learning curves, model selection, and the results after changing the images.
+The Phase 1 notebooks include training code, learning curves, model selection, and the results after changing the images.
+
+**Phase 2: what did the models learn?**
+
+1. [CNN: what it learned](phase2/01_cnn_what_it_learned.ipynb)
+2. [ResNet18: what it learned](phase2/02_resnet18_what_it_learned.ipynb)
+
+Both Phase 2 notebooks have the same sections. Part A uses standard plots: Grad-CAM, Fourier spectra, low-/high-pass tests, layer probes and every training checkpoint. Part B uses more complex views: a projection aligned with the decision, nearest training neighbours and the model's gradient split by frequency. The ResNet18 notebook ends with a side-by-side comparison of both models.
+
+The saved outputs are visible on GitHub.
 
 ## Report and presentation
 
-- [AI-assisted visualization report](ai_reflection_midpoint.md)
-- [Five-minute presentation](presentations/Phase_1_5min.pptx)
+- [Phase 1 AI-assisted visualization report](ai_reflection_midpoint.md)
+- [Phase 2 AI interaction log](ai_log_phase2.md)
+- [Phase 1 five-minute presentation](presentations/Phase_1_5min.pptx)
 - [Team information](team-info.json) and [workload split](workload.json)
 
 ## Running the notebooks
@@ -25,6 +35,8 @@ Install the packages with `python -m pip install -r requirements.txt`, then open
 Run All uses the saved results in `phase1/data/`. It does not need the full dataset or trained weights. [The data guide](phase1/data/README.md) explains the saved files.
 
 To train again, download [CIFAKE](https://www.kaggle.com/datasets/birdy654/cifake-real-and-ai-generated-synthetic-images). Put its `train/` and `test/` folders in `data/cifake/`, run `python phase1/prepare_data.py` from this folder, and set `RUN_TRAINING = True` in a model notebook. New runs save to their own folders. The submission plots continue to show the recorded experiment.
+
+The Phase 2 notebooks read their saved measurements from `phase2/data/` ([data guide](phase2/data/README.md)). `RUN_ANALYSIS = True` recomputes them; this needs the prepared split and the recorded runs' weights with one checkpoint per epoch, which are not in this repository. Gradients are computed on the CPU, because the Apple GPU returned wrong gradients for larger batches.
 
 
 ## Team
