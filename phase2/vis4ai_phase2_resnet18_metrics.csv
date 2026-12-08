@@ -1,0 +1,11 @@
+Module,Metric,Value
+1. Activation Embedding,Penultimate (layer4 512-D) Cosine Silhouette,0.0157
+1. Activation Embedding,Early Layer (layer1 64-D) Cosine Silhouette,0.0017
+1. Activation Embedding,t-SNE vs 512-D Distance Rank Preservation,0.3785
+2. Learnt Variation,Intra-Class Sub-Clusters Discovered,4
+2. Learnt Ambiguity,Ambiguous vs Pure-Class Neuron Jaccard Overlap,0.059
+3. Modality Gap,Visual vs Semantic Centroid L2 Gap,0.358
+3. Modality Gap,Modality Linear Separability Accuracy,1.0
+4. Projection Path Explorer,Mean Weight Step L2 (LR=3e-4 vs LR=3e-5),0.049 vs 0.007
+5. Local -> Higher-Level Insights,Top Real / Fake Discriminative Neurons,"R:[421, 122, 178] | F:[251, 394, 508]"
+6. Visagreement (HP Tuning),Best Model Inter-Technique Cosine Agreement,0.6431
