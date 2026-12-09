@@ -17,7 +17,7 @@ The Phase 1 notebooks include training code, learning curves, model selection, a
 1. [CNN: what it learned](phase2/01_cnn_what_it_learned.ipynb)
 2. [ResNet18: what it learned](phase2/02_resnet18_what_it_learned.ipynb)
 
-Both Phase 2 notebooks have the same sections. Part A uses standard plots: Grad-CAM, Fourier spectra, low-/high-pass tests, layer probes and every training checkpoint. Part B uses more complex views: a projection aligned with the decision, nearest training neighbours and the model's gradient split by frequency. The ResNet18 notebook ends with a side-by-side comparison of both models.
+Both Phase 2 notebooks have the same sections, and every question comes from a Phase 1 result. Part A uses standard plots from the lectures and Lab 4: a partial dependence plot with ICE curves for low-/high-pass filtering, class × neuron heatmaps across layers with linear probes, the most class-selective neurons with their top images and saliency, nearest training neighbours, and every training checkpoint. Part B uses more complex views: a projection whose x-axis is the decision (checked against distances and K-means in the full space), a Jaccard matrix of active neurons, the model's gradient split by frequency, and a comparison of three explanation methods (Grad-CAM, input × gradient and occlusion). The ResNet18 notebook ends with a table comparing both models.
 
 The saved outputs are visible on GitHub.
 
