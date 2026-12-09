@@ -1,6 +1,6 @@
 # Phase I: AI-assisted visualization
 
-Adam and Gabor both worked on the human and AI-assisted parts of the project because the other two group members dropped out.
+Adam and Gabor both worked on the human and AI-assisted parts of the project because the other two group members dropped out. For the same reason, we cannot provide a complete log of our AI interactions for Phase I. A few example prompts are in the section "Hypothetical prompts and decisions" below.
 
 We wanted to understand how the CNN and ResNet18 react when an image changes. Accuracy gave us a starting point. We also wanted to see which images confused the models and what those images had in common.
 
