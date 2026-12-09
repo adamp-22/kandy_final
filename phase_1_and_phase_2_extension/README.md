@@ -1,6 +1,6 @@
 # Phase 1 and Phase 2 extension
 
-Gabor's notebooks: MobileNetV2 and ResNet18 on a separate dataset of real and fake face photos. They are not part of the CIFAKE pipeline in `phase1/` and `phase2/`.
+Gabor's notebooks: MobileNetV2 and ResNet18 trained and analysed on a different dataset of real and fake face photos. The images are used at 224 × 224 pixels instead of CIFAKE's 32 × 32, so this extension gives a feeling for how training and model behaviour look at a higher resolution. It is not part of the CIFAKE pipeline in `phase1/` and `phase2/`.
 
 - `Phase1_MobileNetV2.ipynb`, `Phase1_ResNet18.ipynb`: training and Phase 1 analysis
 - `Phase2_MobileNetV2.ipynb`, `Phase2_Resnet18.ipynb`: Phase 2 analysis
