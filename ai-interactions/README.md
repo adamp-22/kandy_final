@@ -11,4 +11,4 @@ Because two group members dropped out and the project was large, AI was also use
 
 - [`ai_reflection_midpoint.md`](ai_reflection_midpoint.md): Phase I reflection on the AI-assisted plots
 - [`ai_reflection_phase2.md`](ai_reflection_phase2.md): Phase II reflection on the AI-assisted plots, with example prompts
-- [`ai_log_phase2.md`](ai_log_phase2.md): Phase II AI interaction log
+- [`ai_prompts_phase2.md`](ai_prompts_phase2.md): Phase II prompts for the AI-assisted plots
