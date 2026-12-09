@@ -28,6 +28,7 @@ The saved outputs are visible on GitHub.
 - [Phase 2 AI-assisted visualization report](ai-interactions/ai_reflection_phase2.md)
 - [Phase 2 AI interaction log](ai-interactions/ai_log_phase2.md)
 - [Phase 1 five-minute presentation](presentations/Phase_1_5min.pptx)
+- [Final ten-minute presentation](presentations/Final_10min.pdf)
 - [Team information](team-info.json) and [workload split](workload.json)
 
 ## Running the notebooks
