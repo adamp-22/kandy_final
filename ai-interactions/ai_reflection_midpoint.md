@@ -92,5 +92,5 @@ An AI suggestion can sound useful and still need checking. A summary chart can h
 
 ## Analysis sources
 
-- [CNN notebook: A4–A5 and B1–B3](phase1/02_cnn_training_and_visualization.ipynb)
-- [ResNet18 notebook: A4–A5 and B1–B3](phase1/03_resnet18_finetuning_and_visualization.ipynb)
+- [CNN notebook: A4–A5 and B1–B3](../phase1/02_cnn_training_and_visualization.ipynb)
+- [ResNet18 notebook: A4–A5 and B1–B3](../phase1/03_resnet18_finetuning_and_visualization.ipynb)

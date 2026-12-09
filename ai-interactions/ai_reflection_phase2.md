@@ -82,5 +82,5 @@ Gradients from the Mac GPU (MPS) were also not reliable for batches, so all grad
 
 ## Analysis sources
 
-- [CNN notebook: Part B](phase2/01_cnn_what_it_learned.ipynb)
-- [ResNet18 notebook: Part B and the CNN vs ResNet18 comparison](phase2/02_resnet18_what_it_learned.ipynb)
+- [CNN notebook: Part B](../phase2/01_cnn_what_it_learned.ipynb)
+- [ResNet18 notebook: Part B and the CNN vs ResNet18 comparison](../phase2/02_resnet18_what_it_learned.ipynb)

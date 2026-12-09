@@ -23,8 +23,10 @@ The saved outputs are visible on GitHub.
 
 ## Report and presentation
 
-- [Phase 1 AI-assisted visualization report](ai_reflection_midpoint.md)
-- [Phase 2 AI interaction log](ai_log_phase2.md)
+- [AI interaction records](ai-interactions/README.md): which parts were made with AI
+- [Phase 1 AI-assisted visualization report](ai-interactions/ai_reflection_midpoint.md)
+- [Phase 2 AI-assisted visualization report](ai-interactions/ai_reflection_phase2.md)
+- [Phase 2 AI interaction log](ai-interactions/ai_log_phase2.md)
 - [Phase 1 five-minute presentation](presentations/Phase_1_5min.pptx)
 - [Team information](team-info.json) and [workload split](workload.json)
 
