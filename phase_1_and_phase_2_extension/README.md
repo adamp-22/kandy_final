@@ -1,4 +1,4 @@
-# Phase 2 extension
+# Phase 1 and Phase 2 extension
 
 Gabor's notebooks: MobileNetV2 and ResNet18 on a separate dataset of real and fake face photos. They are not part of the CIFAKE pipeline in `phase1/` and `phase2/`.
 

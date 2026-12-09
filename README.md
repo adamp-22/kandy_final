@@ -21,7 +21,7 @@ Both Phase 2 notebooks have the same sections, and every question comes from a P
 
 The saved outputs are visible on GitHub.
 
-**Phase 2 extension:** Gabor's MobileNetV2 and ResNet18 notebooks on a separate face dataset are in [`phase_2_extension/`](phase_2_extension/README.md).
+**Phase 1 and Phase 2 extension:** Gabor's MobileNetV2 and ResNet18 notebooks on a separate face dataset are in [`phase_1_and_phase_2_extension/`](phase_1_and_phase_2_extension/README.md).
 
 ## Report and presentation
 
